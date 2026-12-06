@@ -16,9 +16,9 @@ Birden fazla Excel dosyasını (örneğin şubelerin ayrı ayrı tuttuğu satı�
 
 ## Ekran görüntüleri
 
-![Şube özeti ve ciro grafiği](gorseller/sube-ozeti.png)
+![Şube özeti ve ciro grafiği](/sube-ozeti.png)
 
-![Aylık ciro trendi](gorseller/aylik-trend.png)
+![Aylık ciro trendi](/aylik-trend.png)
 
 ## Rapordaki sayfalar
 
